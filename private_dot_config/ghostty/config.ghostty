@@ -1,0 +1,44 @@
+# GTK only
+language = ja
+
+font-family = JetBrains Mono
+font-family = Noto Sans Mono CJK JP
+
+# 0galitfr <= != -> あります。
+font-feature = +liga, +calt
+
+quit-after-last-window-closed = true
+
+copy-on-select = clipboard
+
+window-new-tab-position = end
+
+background-opacity = 0.9
+background-blur = true
+unfocused-split-opacity = 1.0
+
+#theme = dark:TokyoNight Night,light:Aizen Light
+theme = TokyoNight Night
+
+selection-word-chars = ─ `~!@#$%^&*()-=+_[]{};: '\"\\|,.<>/? 　｀〜！（）ー＝＋「」『』【】；：＼￥，．、。＜＞･・／？
+
+cursor-color = #e0af68
+
+mouse-hide-while-typing = true
+mouse-shift-capture = true
+
+shell-integration-features = cursor, sudo, title, ssh-env, ssh-terminfo
+
+quick-terminal-size = 50%,80%
+
+keybind = global:f12=toggle_quick_terminal
+
+# macOS only
+window-save-state = always
+
+# Neovide style cursor warp motion
+# (mkdir -p "${XDG_CONFIG_HOME:-$HOME/.config}/ghostty/shaders" && cd "$_" \
+# && git clone https://github.com/sahaj-b/ghostty-cursor-shaders)
+#custom-shader = shaders/ghostty-cursor-shaders/cursor_warp.glsl
+
+custom-shader = shaders/ghostty-smooth-caret/smooth-caret.glsl
