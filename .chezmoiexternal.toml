@@ -1,0 +1,8 @@
+[".config/ghostty/shaders/ghostty-smooth-caret"]
+    type = "git-repo"
+    url = "https://github.com/0xTadash1/ghostty-smooth-caret.git"
+
+[".config/git/tokyonight_night.gitconfig"]
+    type = "file"
+    url = "https://raw.githubusercontent.com/folke/tokyonight.nvim/590951094a8f0b422b17c45788500fd719de86aa/extras/delta/tokyonight_night.gitconfig"
+    checksum.sha256 = "c6d89c92e1078c0c518ea402c617baa2acfe1fd5ba08b8af4862fbf24a1d4a6f"
