@@ -132,6 +132,8 @@
 	unset-main-as-master = ! git symbolic-ref -q refs/heads/main && git update-ref -d refs/heads/main
 [wt]
 	basedir = .wt
+[include]
+	path = codediff.gitconfig
 [includeIf "gitdir:~/Projects/Univ/"]
 	path = ~/Projects/Univ/.gitconfig
 [includeIf "gitdir:~/Projects/Job/"]

@@ -1,0 +1,9 @@
+# git mergetool resolves conflicts in Neovim with codediff.nvim
+[merge]
+	tool = codediff
+[mergetool]
+	keepBackup = false
+	prompt = false
+[mergetool "codediff"]
+	trustExitCode = false
+	cmd = nvim \"$MERGED\" -c \"CodeDiff merge \\\"$MERGED\\\"\"
