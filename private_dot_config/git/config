@@ -134,3 +134,5 @@
 	path = ~/Projects/Univ/.gitconfig
 [includeIf "gitdir:~/Projects/Job/"]
 	path = ~/Projects/Job/.gitconfig
+[include]
+	path = job.gitconfig
