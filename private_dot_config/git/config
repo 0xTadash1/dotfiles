@@ -14,8 +14,6 @@
 	preloadIndex = true
 	untrackedCache = true
 	commentString = //
-[remote "origin"]
-	fetch = +refs/notes/*:refs/notes/*
 [status]
 	showUntrackedFiles = all
 [log]
@@ -114,6 +112,7 @@
 	ps = push
 	psf = push --force-with-lease
 	push-notes = push origin refs/notes/*
+	fetch-notes = fetch --no-prune origin refs/notes/*:refs/notes/*
 	pl = pull
 	mergeff = -c merge.ff=true merge
 	l = log
