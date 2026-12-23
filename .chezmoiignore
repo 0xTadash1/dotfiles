@@ -3,3 +3,6 @@
 .config/cava
 .config/fontconfig
 {{ end }}
+{{ if ne .chezmoi.os "darwin" }}
+.config/homebrew
+{{ end }}
