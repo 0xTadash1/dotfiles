@@ -71,8 +71,7 @@
 	navigate = true
 	line-numbers = true
 [include]
-	# Style for delta
-	# `curl -o "$XDG_CONFIG_HOME/git/tokyonight_night.gitconfig" 'https://raw.githubusercontent.com/folke/tokyonight.nvim/main/extras/delta/tokyonight_night.gitconfig'`
+	# Style for delta, fetched by .chezmoiexternal.toml
 	path = tokyonight_night.gitconfig
 [alias]
 	clone = clone --filter=blob:none
