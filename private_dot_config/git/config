@@ -4,7 +4,7 @@
 [init]
 	defaultBranch = main
 [core]
-	sshCommmand = "ssh -i $HOME/.ssh/id_ed25519_github -F none"
+	#sshCommand = "ssh -i $HOME/.ssh/id_ed25519_github -F none"
 	#hooksPath = ~/.config/git/hooks
 	autocrlf = input
 	pager = delta
@@ -13,8 +13,7 @@
 	multiPackIndex = true
 	preloadIndex = true
 	untrackedCache = true
-[remote "origin"]
-	fetch = +refs/notes/*:refs/notes/*
+	commentString = //
 [status]
 	showUntrackedFiles = all
 [log]
@@ -65,14 +64,15 @@
 	cmd = kitty +kitten diff $LOCAL $REMOTE
 [difftool "kitty.gui"]
 	cmd = kitty kitty +kitten diff $LOCAL $REMOTE
+[mergetool "nvimdiff"]
+	layout = LOCAL,BASE,REMOTE / MERGED
 [delta]
 	light = false
 	# To jump between files/commits by pressing n/N key. But it doesn't work for me.
 	navigate = true
 	line-numbers = true
 [include]
-	# Style for delta
-	# `curl -o "$XDG_CONFIG_HOME/git/tokyonight_night.gitconfig" 'https://raw.githubusercontent.com/folke/tokyonight.nvim/main/extras/delta/tokyonight_night.gitconfig'`
+	# Style for delta, fetched by .chezmoiexternal.toml
 	path = tokyonight_night.gitconfig
 [alias]
 	clone = clone --filter=blob:none
@@ -112,6 +112,7 @@
 	ps = push
 	psf = push --force-with-lease
 	push-notes = push origin refs/notes/*
+	fetch-notes = fetch --no-prune origin refs/notes/*:refs/notes/*
 	pl = pull
 	mergeff = -c merge.ff=true merge
 	l = log
@@ -126,11 +127,20 @@
 	log-branch = log main..
 	lb = log-branch
 	inicommit = ! git init && git add -A && git commit -m \"init\"
-	delete-gone-branch = ! git branch -vv | awk '/: gone]/ {print $1}' | xargs -r git branch -d
-	delete-gone-branch-force = ! git branch -vv | awk '/: gone]/ {print $1}' | xargs -r git branch -D
+	untracked-loc = ! git ls-files --others --exclude-standard | xargs wc -l
+	delete-gone-branch = ! git for-each-ref --format='%(refname:short) %(upstream:track)' refs/heads | awk '$2 == \"[gone]\" {print $1}' | xargs -r git branch -d
+	delete-gone-branch-force = ! git for-each-ref --format='%(refname:short) %(upstream:track)' refs/heads | awk '$2 == \"[gone]\" {print $1}' | xargs -r git branch -D
 	main-as-master = symbolic-ref refs/heads/main refs/heads/master
 	unset-main-as-master = ! git symbolic-ref -q refs/heads/main && git update-ref -d refs/heads/main
+[wt]
+	basedir = .wt
+[include]
+	path = codediff.gitconfig
 [includeIf "gitdir:~/Projects/Univ/"]
 	path = ~/Projects/Univ/.gitconfig
 [includeIf "gitdir:~/Projects/Job/"]
+	path = ~/Projects/Job/.gitconfig
+[includeIf "hasconfig:remote.*.url:git@github.com:voyagegroup/**"]
+	path = ~/Projects/Job/.gitconfig
+[includeIf "hasconfig:remote.*.url:https://github.com/voyagegroup/**"]
 	path = ~/Projects/Job/.gitconfig

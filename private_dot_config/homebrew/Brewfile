@@ -1,0 +1,120 @@
+tap "k1low/tap", "https://github.com/k1LoW/homebrew-tap", trusted: true
+tap "oven-sh/bun", trusted: true
+# Code searching, linting, rewriting
+brew "ast-grep"
+# Securely store and access AWS credentials in development environments
+brew "aws-vault"
+# Official Amazon AWS command-line interface
+brew "awscli"
+# Bourne-Again SHell, a UNIX command interpreter
+brew "bash"
+# Clone of cat(1) with syntax highlighting and Git integration
+brew "bat"
+# Secure and free password manager for all of your devices
+brew "bitwarden-cli"
+# Yet another cross-platform graphical process/system monitor
+brew "bottom"
+# Manage your dotfiles across multiple diverse machines, securely
+brew "chezmoi"
+# GNU File, Shell, and Text utilities
+brew "coreutils"
+# Manage AI coding skills and documentation context
+brew "ctx7"
+# Modern, maintained replacement for ls
+brew "eza"
+# Simple, fast and user-friendly alternative to find
+brew "fd"
+# Collection of GNU find, xargs, and locate
+brew "findutils"
+# Command-line fuzzy finder written in Go
+brew "fzf"
+# GitHub command-line tool
+brew "gh"
+# Distributed revision control system
+brew "git"
+# Syntax-highlighting pager for git and diff output
+brew "git-delta"
+# Lightweight and flexible command-line JSON processor
+brew "jq"
+# Command-line and SDK interface to Keeper Password Manager
+brew "keeper-commander"
+# Polyglot runtime manager (asdf rust clone)
+brew "mise"
+# Ambitious Vim-fork focused on extensibility and agility
+brew "neovim"
+# Command-line Git information tool
+brew "onefetch"
+# Pretty system information tool written in Rust
+brew "pfetch-rs"
+# Tool for managing OCI containers and pods
+brew "podman"
+# Search tool like grep and The Silver Searcher
+brew "ripgrep"
+# Very fast implementation of tldr in Rust
+brew "tealdeer"
+# Extremely fast Python package installer and resolver, written in Rust
+brew "uv"
+# Shell extension to navigate your filesystem faster
+brew "zoxide"
+# A Git subcommand that makes `git worktree` simple
+brew "k1low/tap/git-wt"
+# Incredibly fast JavaScript runtime, bundler, transpiler and package manager - all in one.
+brew "oven-sh/bun/bun"
+# Enable Windows-like alt-tab
+cask "alt-tab"
+# Japanese input method
+cask "azookey"
+# OpenAI's coding agent that runs in your terminal
+cask "codex"
+# Humanist sans serif typeface for Latin, Greek and Cyrillic
+cask "font-fira-sans"
+# Monospaced typeface for Latin and Cyrillic
+cask "font-ibm-plex-mono"
+# Neo-grotesque sans serif typeface for Latin, Greek and Cyrillic
+cask "font-ibm-plex-sans"
+# Condensed neo-grotesque sans serif typeface by Mike Abbink and Bold Monday
+cask "font-ibm-plex-sans-condensed"
+# Neo-grotesque sans serif typeface for Japanese and Latin
+cask "font-ibm-plex-sans-jp"
+# Scotch Roman serif typeface for Latin and Cyrillic
+cask "font-ibm-plex-serif"
+# Sans serif designed for interface text on screens
+cask "font-inter"
+# Monospaced coding face with a tall lowercase and programming ligatures
+cask "font-jetbrains-mono"
+# Sans serif typeface for Japanese
+cask "font-noto-sans-cjk-jp"
+# Sans serif typeface for Japanese
+cask "font-noto-sans-jp"
+# Monospaced typeface for Japanese
+cask "font-noto-sans-mono-cjk-jp"
+# Serif typeface for Japanese
+cask "font-noto-serif-cjk-jp"
+# Icon-only font providing Nerd Fonts symbols for terminal fallback
+cask "font-symbols-only-nerd-font"
+# Terminal emulator that uses platform-native UI and GPU acceleration
+cask "ghostty"
+# Keyboard customiser
+cask "karabiner-elements"
+# GPU-based terminal emulator
+cask "kitty"
+# Customise mouse behavior
+cask "linearmouse"
+# Clipboard manager
+cask "maccy"
+# Multi-platform web browser
+cask "microsoft-edge"
+# Utility to extend trackpad functionality
+cask "middleclick"
+# Music app blocker utility
+cask "music-decoy"
+# Tiling window manager
+cask "omniwm"
+# Browse, manage, inspect containers and images
+cask "podman-desktop"
+# Plugin for AWS CLI to start and end sessions that connect to managed instances
+cask "session-manager-plugin"
+# Open-source code editor
+cask "visual-studio-code"
+# Video communication and virtual meeting platform
+cask "zoom"
