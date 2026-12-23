@@ -1,0 +1,5 @@
+{{ if ne .chezmoi.os "linux" }}
+.config/aura
+.config/cava
+.config/fontconfig
+{{ end }}
