@@ -134,3 +134,7 @@
 	path = ~/Projects/Univ/.gitconfig
 [includeIf "gitdir:~/Projects/Job/"]
 	path = ~/Projects/Job/.gitconfig
+[includeIf "hasconfig:remote.*.url:git@github.com:voyagegroup/**"]
+	path = ~/Projects/Job/.gitconfig
+[includeIf "hasconfig:remote.*.url:https://github.com/voyagegroup/**"]
+	path = ~/Projects/Job/.gitconfig
