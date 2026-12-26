@@ -2,6 +2,9 @@ export ZDOTDIR="$HOME/.zsh"
 #export KEYTIMEOUT=10  # default: 40 (= 400ms)
 export HISTFILE="${ZDOTDIR:-$HOME}/.zsh_history"
 
+typeset -U PATH path
+path=(~/.local/bin(N-/) $path)
+
 if [[ -r ${XDG_CONFIG_HOME:-$HOME/.config}/user-dirs.dirs ]]; then
 	emulate sh -c 'set -a; . "${XDG_CONFIG_HOME:-$HOME/.config}/user-dirs.dirs"; set +a'
 fi
