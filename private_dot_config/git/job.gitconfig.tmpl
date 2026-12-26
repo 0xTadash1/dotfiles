@@ -1,0 +1,5 @@
+{{- $org := (bitwardenFields "item" "Projects/Job/.gitconfig").github_org.value -}}
+[includeIf "hasconfig:remote.*.url:git@github.com:{{ $org }}/**"]
+	path = ~/Projects/Job/.gitconfig
+[includeIf "hasconfig:remote.*.url:https://github.com/{{ $org }}/**"]
+	path = ~/Projects/Job/.gitconfig
