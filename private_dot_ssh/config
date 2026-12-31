@@ -9,7 +9,6 @@ Host github.com gist.github.com
 	User            git
 	HostName        %h
 	#TCPKeepAlive    yes
-	IdentitiesOnly  yes
 	ServerAliveInterval 2m
 	ServerAliveCountMax 2
 
