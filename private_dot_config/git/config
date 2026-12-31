@@ -39,6 +39,8 @@
 	verbose = true
 [rerere]
 	enabled = true
+[repack]
+	midxMustContainCruft = false
 [rebase]
 	autoStash = true
 	autoSquash = true
