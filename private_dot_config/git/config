@@ -161,6 +161,8 @@
 	basedir = .wt
 [include]
 	path = codediff.gitconfig
+[include]
+	path = signing.gitconfig
 [includeIf "gitdir:~/Projects/Univ/"]
 	path = ~/Projects/Univ/.gitconfig
 [includeIf "gitdir:~/Projects/Job/"]
