@@ -6,4 +6,4 @@
 	prompt = false
 [mergetool "codediff"]
 	trustExitCode = false
-	cmd = nvim \"$MERGED\" -c \"CodeDiff merge \\\"$MERGED\\\"\"
+	cmd = nvim -c \"lua vim.cmd.CodeDiff({ args = { 'merge', vim.api.nvim_buf_get_name(0) } })\" -- \"$MERGED\"
