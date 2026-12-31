@@ -8,7 +8,7 @@ return {
     dependencies = {
       "nvim-lua/plenary.nvim",
       "folke/snacks.nvim",
-      "esmuellert/codediff.nvim",
+      { "esmuellert/codediff.nvim", cmd = "CodeDiff" },
     },
     opts = {
       integrations = {
