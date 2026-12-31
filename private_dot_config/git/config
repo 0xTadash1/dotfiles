@@ -103,6 +103,11 @@
 	cam = commit -am
 	amend = commit --amend
 	aamend = commit -a --amend
+	reword = history reword
+	fixup = history fixup
+	squash = history squash
+	drop = history drop
+	split = history split
 	ck = checkout
 	b = branch
 	ba = branch -a
