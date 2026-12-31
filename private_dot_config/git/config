@@ -120,6 +120,24 @@
 	psf = push --force-with-lease
 	push-notes = push origin refs/notes/*
 	fetch-notes = fetch --no-prune origin refs/notes/*:refs/notes/*
+	push-refs-stashes = "! f() { \
+			usage='usage: git push-refs-stashes <name> [<stash>...] | --delete <name>'; \
+			delete=; \
+			if [ \"$1\" = --delete ]; then delete=yes; shift; fi; \
+			if [ -z \"$1\" ]; then echo \"$usage\" >&2; exit 1; fi; \
+			ref=refs/stashes/$1; shift; \
+			if [ -n \"$delete\" ]; then git push --no-follow-tags origin --delete $ref; exit; fi; \
+			expected_remote_tip=$(git rev-parse --verify --quiet $ref); \
+			exported_stashes=$(git stash export --print \"$@\") && \
+			git push --no-follow-tags --force-with-lease=$ref:$expected_remote_tip origin $exported_stashes:$ref && \
+			git update-ref $ref $exported_stashes; \
+		}; f"
+	fetch-refs-stashes = fetch --no-prune origin +refs/stashes/*:refs/stashes/*
+	list-refs-stashes = "! git for-each-ref --format='%(refname)' refs/stashes | while read -r ref; do echo $ref; git log --first-parent --min-parents=2 --format='  %cr %s' $ref; done"
+	delete-refs-stashes = "! f() { \
+			if [ -z \"$1\" ]; then echo 'usage: git delete-refs-stashes <name>' >&2; exit 1; fi; \
+			git update-ref -d refs/stashes/$1; \
+		}; f"
 	pl = pull
 	mergeff = -c merge.ff=true merge
 	l = log
