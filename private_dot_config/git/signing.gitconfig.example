@@ -1,0 +1,10 @@
+# Copy to signing.gitconfig in this directory. The steps are in .github/gpg-keys.md of the dotfiles repository.
+[user]
+	# Fingerprint of this machine's [SA] subkey.
+	# The trailing ! makes gpg use exactly this subkey. Without it, gpg uses the newest signing subkey, even if this names another one.
+	signingKey = 0000000000000000000000000000000000000000!
+[commit]
+	gpgSign = true
+[tag]
+	# gpgSign would turn every `git tag NAME` into an annotated tag, which push.followTags then publishes.
+	forceSignAnnotated = true

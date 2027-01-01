@@ -1,0 +1,4 @@
+enable-ssh-support
+{{ with lookPath "pinentry-mac" -}}
+pinentry-program {{ . }}
+{{ end -}}
